@@ -1,0 +1,2501 @@
+{
+  "instrument": "NQ",
+  "direction": "long",
+  "as_of": "2026-12-10T21:00:00Z",
+  "next_open": null,
+  "note": "Synthetic completed 15m RTH bars and completed 4h bars, plus one forming 4h bar (complete=false) whose close crashes. The forming bar must not affect the score.",
+  "htf_bars": [
+    {
+      "timestamp": "2026-12-04T02:00:00Z",
+      "open": 20500.0,
+      "high": 20520.0,
+      "low": 20496.75,
+      "close": 20516.0,
+      "volume": 120000.0,
+      "complete": true,
+      "timeframe": "4h"
+    },
+    {
+      "timestamp": "2026-12-04T06:00:00Z",
+      "open": 20516.0,
+      "high": 20536.0,
+      "low": 20512.75,
+      "close": 20532.0,
+      "volume": 120000.0,
+      "complete": true,
+      "timeframe": "4h"
+    },
+    {
+      "timestamp": "2026-12-04T10:00:00Z",
+      "open": 20532.0,
+      "high": 20552.0,
+      "low": 20528.75,
+      "close": 20548.0,
+      "volume": 120000.0,
+      "complete": true,
+      "timeframe": "4h"
+    },
+    {
+      "timestamp": "2026-12-04T14:00:00Z",
+      "open": 20548.0,
+      "high": 20557.5,
+      "low": 20544.75,
+      "close": 20553.5,
+      "volume": 120000.0,
+      "complete": true,
+      "timeframe": "4h"
+    },
+    {
+      "timestamp": "2026-12-04T18:00:00Z",
+      "open": 20553.5,
+      "high": 20573.5,
+      "low": 20550.25,
+      "close": 20569.5,
+      "volume": 120000.0,
+      "complete": true,
+      "timeframe": "4h"
+    },
+    {
+      "timestamp": "2026-12-04T22:00:00Z",
+      "open": 20569.5,
+      "high": 20589.5,
+      "low": 20566.25,
+      "close": 20585.5,
+      "volume": 120000.0,
+      "complete": true,
+      "timeframe": "4h"
+    },
+    {
+      "timestamp": "2026-12-05T02:00:00Z",
+      "open": 20585.5,
+      "high": 20605.5,
+      "low": 20582.25,
+      "close": 20601.5,
+      "volume": 120000.0,
+      "complete": true,
+      "timeframe": "4h"
+    },
+    {
+      "timestamp": "2026-12-05T06:00:00Z",
+      "open": 20601.5,
+      "high": 20611.0,
+      "low": 20598.25,
+      "close": 20607.0,
+      "volume": 120000.0,
+      "complete": true,
+      "timeframe": "4h"
+    },
+    {
+      "timestamp": "2026-12-05T10:00:00Z",
+      "open": 20607.0,
+      "high": 20627.0,
+      "low": 20603.75,
+      "close": 20623.0,
+      "volume": 120000.0,
+      "complete": true,
+      "timeframe": "4h"
+    },
+    {
+      "timestamp": "2026-12-05T14:00:00Z",
+      "open": 20623.0,
+      "high": 20643.0,
+      "low": 20619.75,
+      "close": 20639.0,
+      "volume": 120000.0,
+      "complete": true,
+      "timeframe": "4h"
+    },
+    {
+      "timestamp": "2026-12-05T18:00:00Z",
+      "open": 20639.0,
+      "high": 20659.0,
+      "low": 20635.75,
+      "close": 20655.0,
+      "volume": 120000.0,
+      "complete": true,
+      "timeframe": "4h"
+    },
+    {
+      "timestamp": "2026-12-05T22:00:00Z",
+      "open": 20655.0,
+      "high": 20664.5,
+      "low": 20651.75,
+      "close": 20660.5,
+      "volume": 120000.0,
+      "complete": true,
+      "timeframe": "4h"
+    },
+    {
+      "timestamp": "2026-12-06T02:00:00Z",
+      "open": 20660.5,
+      "high": 20680.5,
+      "low": 20657.25,
+      "close": 20676.5,
+      "volume": 120000.0,
+      "complete": true,
+      "timeframe": "4h"
+    },
+    {
+      "timestamp": "2026-12-06T06:00:00Z",
+      "open": 20676.5,
+      "high": 20696.5,
+      "low": 20673.25,
+      "close": 20692.5,
+      "volume": 120000.0,
+      "complete": true,
+      "timeframe": "4h"
+    },
+    {
+      "timestamp": "2026-12-06T10:00:00Z",
+      "open": 20692.5,
+      "high": 20712.5,
+      "low": 20689.25,
+      "close": 20708.5,
+      "volume": 120000.0,
+      "complete": true,
+      "timeframe": "4h"
+    },
+    {
+      "timestamp": "2026-12-06T14:00:00Z",
+      "open": 20708.5,
+      "high": 20718.0,
+      "low": 20705.25,
+      "close": 20714.0,
+      "volume": 120000.0,
+      "complete": true,
+      "timeframe": "4h"
+    },
+    {
+      "timestamp": "2026-12-06T18:00:00Z",
+      "open": 20714.0,
+      "high": 20734.0,
+      "low": 20710.75,
+      "close": 20730.0,
+      "volume": 120000.0,
+      "complete": true,
+      "timeframe": "4h"
+    },
+    {
+      "timestamp": "2026-12-06T22:00:00Z",
+      "open": 20730.0,
+      "high": 20750.0,
+      "low": 20726.75,
+      "close": 20746.0,
+      "volume": 120000.0,
+      "complete": true,
+      "timeframe": "4h"
+    },
+    {
+      "timestamp": "2026-12-07T02:00:00Z",
+      "open": 20746.0,
+      "high": 20766.0,
+      "low": 20742.75,
+      "close": 20762.0,
+      "volume": 120000.0,
+      "complete": true,
+      "timeframe": "4h"
+    },
+    {
+      "timestamp": "2026-12-07T06:00:00Z",
+      "open": 20762.0,
+      "high": 20771.5,
+      "low": 20758.75,
+      "close": 20767.5,
+      "volume": 120000.0,
+      "complete": true,
+      "timeframe": "4h"
+    },
+    {
+      "timestamp": "2026-12-07T10:00:00Z",
+      "open": 20767.5,
+      "high": 20787.5,
+      "low": 20764.25,
+      "close": 20783.5,
+      "volume": 120000.0,
+      "complete": true,
+      "timeframe": "4h"
+    },
+    {
+      "timestamp": "2026-12-07T14:00:00Z",
+      "open": 20783.5,
+      "high": 20803.5,
+      "low": 20780.25,
+      "close": 20799.5,
+      "volume": 120000.0,
+      "complete": true,
+      "timeframe": "4h"
+    },
+    {
+      "timestamp": "2026-12-07T18:00:00Z",
+      "open": 20799.5,
+      "high": 20819.5,
+      "low": 20796.25,
+      "close": 20815.5,
+      "volume": 120000.0,
+      "complete": true,
+      "timeframe": "4h"
+    },
+    {
+      "timestamp": "2026-12-07T22:00:00Z",
+      "open": 20815.5,
+      "high": 20825.0,
+      "low": 20812.25,
+      "close": 20821.0,
+      "volume": 120000.0,
+      "complete": true,
+      "timeframe": "4h"
+    },
+    {
+      "timestamp": "2026-12-08T02:00:00Z",
+      "open": 20821.0,
+      "high": 20841.0,
+      "low": 20817.75,
+      "close": 20837.0,
+      "volume": 120000.0,
+      "complete": true,
+      "timeframe": "4h"
+    },
+    {
+      "timestamp": "2026-12-08T06:00:00Z",
+      "open": 20837.0,
+      "high": 20857.0,
+      "low": 20833.75,
+      "close": 20853.0,
+      "volume": 120000.0,
+      "complete": true,
+      "timeframe": "4h"
+    },
+    {
+      "timestamp": "2026-12-08T10:00:00Z",
+      "open": 20853.0,
+      "high": 20873.0,
+      "low": 20849.75,
+      "close": 20869.0,
+      "volume": 120000.0,
+      "complete": true,
+      "timeframe": "4h"
+    },
+    {
+      "timestamp": "2026-12-08T14:00:00Z",
+      "open": 20869.0,
+      "high": 20878.5,
+      "low": 20865.75,
+      "close": 20874.5,
+      "volume": 120000.0,
+      "complete": true,
+      "timeframe": "4h"
+    },
+    {
+      "timestamp": "2026-12-08T18:00:00Z",
+      "open": 20874.5,
+      "high": 20894.5,
+      "low": 20871.25,
+      "close": 20890.5,
+      "volume": 120000.0,
+      "complete": true,
+      "timeframe": "4h"
+    },
+    {
+      "timestamp": "2026-12-08T22:00:00Z",
+      "open": 20890.5,
+      "high": 20910.5,
+      "low": 20887.25,
+      "close": 20906.5,
+      "volume": 120000.0,
+      "complete": true,
+      "timeframe": "4h"
+    },
+    {
+      "timestamp": "2026-12-09T02:00:00Z",
+      "open": 20906.5,
+      "high": 20926.5,
+      "low": 20903.25,
+      "close": 20922.5,
+      "volume": 120000.0,
+      "complete": true,
+      "timeframe": "4h"
+    },
+    {
+      "timestamp": "2026-12-09T06:00:00Z",
+      "open": 20922.5,
+      "high": 20932.0,
+      "low": 20919.25,
+      "close": 20928.0,
+      "volume": 120000.0,
+      "complete": true,
+      "timeframe": "4h"
+    },
+    {
+      "timestamp": "2026-12-09T10:00:00Z",
+      "open": 20928.0,
+      "high": 20948.0,
+      "low": 20924.75,
+      "close": 20944.0,
+      "volume": 120000.0,
+      "complete": true,
+      "timeframe": "4h"
+    },
+    {
+      "timestamp": "2026-12-09T14:00:00Z",
+      "open": 20944.0,
+      "high": 20964.0,
+      "low": 20940.75,
+      "close": 20960.0,
+      "volume": 120000.0,
+      "complete": true,
+      "timeframe": "4h"
+    },
+    {
+      "timestamp": "2026-12-09T18:00:00Z",
+      "open": 20960.0,
+      "high": 20980.0,
+      "low": 20956.75,
+      "close": 20976.0,
+      "volume": 120000.0,
+      "complete": true,
+      "timeframe": "4h"
+    },
+    {
+      "timestamp": "2026-12-09T22:00:00Z",
+      "open": 20976.0,
+      "high": 20985.5,
+      "low": 20972.75,
+      "close": 20981.5,
+      "volume": 120000.0,
+      "complete": true,
+      "timeframe": "4h"
+    },
+    {
+      "timestamp": "2026-12-10T02:00:00Z",
+      "open": 20981.5,
+      "high": 21001.5,
+      "low": 20978.25,
+      "close": 20997.5,
+      "volume": 120000.0,
+      "complete": true,
+      "timeframe": "4h"
+    },
+    {
+      "timestamp": "2026-12-10T06:00:00Z",
+      "open": 20997.5,
+      "high": 21017.5,
+      "low": 20994.25,
+      "close": 21013.5,
+      "volume": 120000.0,
+      "complete": true,
+      "timeframe": "4h"
+    },
+    {
+      "timestamp": "2026-12-10T10:00:00Z",
+      "open": 21013.5,
+      "high": 21033.5,
+      "low": 21010.25,
+      "close": 21029.5,
+      "volume": 120000.0,
+      "complete": true,
+      "timeframe": "4h"
+    },
+    {
+      "timestamp": "2026-12-10T14:00:00Z",
+      "open": 21029.5,
+      "high": 21039.0,
+      "low": 21026.25,
+      "close": 21035.0,
+      "volume": 120000.0,
+      "complete": true,
+      "timeframe": "4h"
+    },
+    {
+      "timestamp": "2026-12-10T18:00:00Z",
+      "open": 21035.0,
+      "high": 21035.5,
+      "low": 10517.5,
+      "close": 10517.5,
+      "volume": 10.0,
+      "complete": false,
+      "timeframe": "4h"
+    }
+  ],
+  "signal_bars": [
+    {
+      "timestamp": "2026-12-01T14:30:00Z",
+      "open": 21000.0,
+      "high": 21002.5,
+      "low": 20999.5,
+      "close": 21002.0,
+      "volume": 12936.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-01T14:45:00Z",
+      "open": 21002.0,
+      "high": 21004.5,
+      "low": 21001.5,
+      "close": 21004.0,
+      "volume": 12936.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-01T15:00:00Z",
+      "open": 21004.0,
+      "high": 21006.5,
+      "low": 21003.5,
+      "close": 21006.0,
+      "volume": 5880.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-01T15:15:00Z",
+      "open": 21006.0,
+      "high": 21006.5,
+      "low": 21003.25,
+      "close": 21003.75,
+      "volume": 5880.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-01T15:30:00Z",
+      "open": 21003.75,
+      "high": 21006.25,
+      "low": 21003.25,
+      "close": 21005.75,
+      "volume": 5880.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-01T15:45:00Z",
+      "open": 21005.75,
+      "high": 21008.25,
+      "low": 21005.25,
+      "close": 21007.75,
+      "volume": 5880.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-01T16:00:00Z",
+      "open": 21007.75,
+      "high": 21010.25,
+      "low": 21007.25,
+      "close": 21009.75,
+      "volume": 5880.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-01T16:15:00Z",
+      "open": 21009.75,
+      "high": 21010.25,
+      "low": 21007.0,
+      "close": 21007.5,
+      "volume": 5880.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-01T16:30:00Z",
+      "open": 21007.5,
+      "high": 21010.0,
+      "low": 21007.0,
+      "close": 21009.5,
+      "volume": 5880.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-01T16:45:00Z",
+      "open": 21009.5,
+      "high": 21012.0,
+      "low": 21009.0,
+      "close": 21011.5,
+      "volume": 5880.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-01T17:00:00Z",
+      "open": 21011.5,
+      "high": 21014.0,
+      "low": 21011.0,
+      "close": 21013.5,
+      "volume": 5880.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-01T17:15:00Z",
+      "open": 21013.5,
+      "high": 21014.0,
+      "low": 21010.75,
+      "close": 21011.25,
+      "volume": 4116.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-01T17:30:00Z",
+      "open": 21011.25,
+      "high": 21013.75,
+      "low": 21010.75,
+      "close": 21013.25,
+      "volume": 4116.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-01T17:45:00Z",
+      "open": 21013.25,
+      "high": 21015.75,
+      "low": 21012.75,
+      "close": 21015.25,
+      "volume": 4116.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-01T18:00:00Z",
+      "open": 21015.25,
+      "high": 21017.75,
+      "low": 21014.75,
+      "close": 21017.25,
+      "volume": 4116.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-01T18:15:00Z",
+      "open": 21017.25,
+      "high": 21017.75,
+      "low": 21014.5,
+      "close": 21015.0,
+      "volume": 4116.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-01T18:30:00Z",
+      "open": 21015.0,
+      "high": 21017.5,
+      "low": 21014.5,
+      "close": 21017.0,
+      "volume": 4116.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-01T18:45:00Z",
+      "open": 21017.0,
+      "high": 21019.5,
+      "low": 21016.5,
+      "close": 21019.0,
+      "volume": 5880.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-01T19:00:00Z",
+      "open": 21019.0,
+      "high": 21021.5,
+      "low": 21018.5,
+      "close": 21021.0,
+      "volume": 5880.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-01T19:15:00Z",
+      "open": 21021.0,
+      "high": 21021.5,
+      "low": 21018.25,
+      "close": 21018.75,
+      "volume": 5880.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-01T19:30:00Z",
+      "open": 21018.75,
+      "high": 21021.25,
+      "low": 21018.25,
+      "close": 21020.75,
+      "volume": 5880.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-01T19:45:00Z",
+      "open": 21020.75,
+      "high": 21023.25,
+      "low": 21020.25,
+      "close": 21022.75,
+      "volume": 5880.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-01T20:00:00Z",
+      "open": 21022.75,
+      "high": 21025.25,
+      "low": 21022.25,
+      "close": 21024.75,
+      "volume": 5880.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-01T20:15:00Z",
+      "open": 21024.75,
+      "high": 21025.25,
+      "low": 21022.0,
+      "close": 21022.5,
+      "volume": 5880.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-01T20:30:00Z",
+      "open": 21022.5,
+      "high": 21025.0,
+      "low": 21022.0,
+      "close": 21024.5,
+      "volume": 8232.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-01T20:45:00Z",
+      "open": 21024.5,
+      "high": 21027.0,
+      "low": 21024.0,
+      "close": 21026.5,
+      "volume": 8232.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-02T14:30:00Z",
+      "open": 21026.5,
+      "high": 21029.0,
+      "low": 21026.0,
+      "close": 21028.5,
+      "volume": 13200.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-02T14:45:00Z",
+      "open": 21028.5,
+      "high": 21031.0,
+      "low": 21028.0,
+      "close": 21030.5,
+      "volume": 13200.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-02T15:00:00Z",
+      "open": 21030.5,
+      "high": 21033.0,
+      "low": 21030.0,
+      "close": 21032.5,
+      "volume": 6000.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-02T15:15:00Z",
+      "open": 21032.5,
+      "high": 21033.0,
+      "low": 21029.75,
+      "close": 21030.25,
+      "volume": 6000.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-02T15:30:00Z",
+      "open": 21030.25,
+      "high": 21032.75,
+      "low": 21029.75,
+      "close": 21032.25,
+      "volume": 6000.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-02T15:45:00Z",
+      "open": 21032.25,
+      "high": 21034.75,
+      "low": 21031.75,
+      "close": 21034.25,
+      "volume": 6000.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-02T16:00:00Z",
+      "open": 21034.25,
+      "high": 21036.75,
+      "low": 21033.75,
+      "close": 21036.25,
+      "volume": 6000.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-02T16:15:00Z",
+      "open": 21036.25,
+      "high": 21036.75,
+      "low": 21033.5,
+      "close": 21034.0,
+      "volume": 6000.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-02T16:30:00Z",
+      "open": 21034.0,
+      "high": 21036.5,
+      "low": 21033.5,
+      "close": 21036.0,
+      "volume": 6000.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-02T16:45:00Z",
+      "open": 21036.0,
+      "high": 21038.5,
+      "low": 21035.5,
+      "close": 21038.0,
+      "volume": 6000.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-02T17:00:00Z",
+      "open": 21038.0,
+      "high": 21040.5,
+      "low": 21037.5,
+      "close": 21040.0,
+      "volume": 6000.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-02T17:15:00Z",
+      "open": 21040.0,
+      "high": 21040.5,
+      "low": 21037.25,
+      "close": 21037.75,
+      "volume": 4200.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-02T17:30:00Z",
+      "open": 21037.75,
+      "high": 21040.25,
+      "low": 21037.25,
+      "close": 21039.75,
+      "volume": 4200.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-02T17:45:00Z",
+      "open": 21039.75,
+      "high": 21042.25,
+      "low": 21039.25,
+      "close": 21041.75,
+      "volume": 4200.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-02T18:00:00Z",
+      "open": 21041.75,
+      "high": 21044.25,
+      "low": 21041.25,
+      "close": 21043.75,
+      "volume": 4200.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-02T18:15:00Z",
+      "open": 21043.75,
+      "high": 21044.25,
+      "low": 21041.0,
+      "close": 21041.5,
+      "volume": 4200.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-02T18:30:00Z",
+      "open": 21041.5,
+      "high": 21044.0,
+      "low": 21041.0,
+      "close": 21043.5,
+      "volume": 4200.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-02T18:45:00Z",
+      "open": 21043.5,
+      "high": 21046.0,
+      "low": 21043.0,
+      "close": 21045.5,
+      "volume": 6000.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-02T19:00:00Z",
+      "open": 21045.5,
+      "high": 21048.0,
+      "low": 21045.0,
+      "close": 21047.5,
+      "volume": 6000.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-02T19:15:00Z",
+      "open": 21047.5,
+      "high": 21048.0,
+      "low": 21044.75,
+      "close": 21045.25,
+      "volume": 6000.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-02T19:30:00Z",
+      "open": 21045.25,
+      "high": 21047.75,
+      "low": 21044.75,
+      "close": 21047.25,
+      "volume": 6000.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-02T19:45:00Z",
+      "open": 21047.25,
+      "high": 21049.75,
+      "low": 21046.75,
+      "close": 21049.25,
+      "volume": 6000.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-02T20:00:00Z",
+      "open": 21049.25,
+      "high": 21051.75,
+      "low": 21048.75,
+      "close": 21051.25,
+      "volume": 6000.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-02T20:15:00Z",
+      "open": 21051.25,
+      "high": 21051.75,
+      "low": 21048.5,
+      "close": 21049.0,
+      "volume": 6000.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-02T20:30:00Z",
+      "open": 21049.0,
+      "high": 21051.5,
+      "low": 21048.5,
+      "close": 21051.0,
+      "volume": 8400.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-02T20:45:00Z",
+      "open": 21051.0,
+      "high": 21053.5,
+      "low": 21050.5,
+      "close": 21053.0,
+      "volume": 8400.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-03T14:30:00Z",
+      "open": 21053.0,
+      "high": 21055.5,
+      "low": 21052.5,
+      "close": 21055.0,
+      "volume": 13464.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-03T14:45:00Z",
+      "open": 21055.0,
+      "high": 21057.5,
+      "low": 21054.5,
+      "close": 21057.0,
+      "volume": 13464.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-03T15:00:00Z",
+      "open": 21057.0,
+      "high": 21059.5,
+      "low": 21056.5,
+      "close": 21059.0,
+      "volume": 6120.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-03T15:15:00Z",
+      "open": 21059.0,
+      "high": 21059.5,
+      "low": 21056.25,
+      "close": 21056.75,
+      "volume": 6120.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-03T15:30:00Z",
+      "open": 21056.75,
+      "high": 21059.25,
+      "low": 21056.25,
+      "close": 21058.75,
+      "volume": 6120.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-03T15:45:00Z",
+      "open": 21058.75,
+      "high": 21061.25,
+      "low": 21058.25,
+      "close": 21060.75,
+      "volume": 6120.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-03T16:00:00Z",
+      "open": 21060.75,
+      "high": 21063.25,
+      "low": 21060.25,
+      "close": 21062.75,
+      "volume": 6120.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-03T16:15:00Z",
+      "open": 21062.75,
+      "high": 21063.25,
+      "low": 21060.0,
+      "close": 21060.5,
+      "volume": 6120.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-03T16:30:00Z",
+      "open": 21060.5,
+      "high": 21063.0,
+      "low": 21060.0,
+      "close": 21062.5,
+      "volume": 6120.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-03T16:45:00Z",
+      "open": 21062.5,
+      "high": 21065.0,
+      "low": 21062.0,
+      "close": 21064.5,
+      "volume": 6120.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-03T17:00:00Z",
+      "open": 21064.5,
+      "high": 21067.0,
+      "low": 21064.0,
+      "close": 21066.5,
+      "volume": 6120.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-03T17:15:00Z",
+      "open": 21066.5,
+      "high": 21067.0,
+      "low": 21063.75,
+      "close": 21064.25,
+      "volume": 4284.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-03T17:30:00Z",
+      "open": 21064.25,
+      "high": 21066.75,
+      "low": 21063.75,
+      "close": 21066.25,
+      "volume": 4284.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-03T17:45:00Z",
+      "open": 21066.25,
+      "high": 21068.75,
+      "low": 21065.75,
+      "close": 21068.25,
+      "volume": 4284.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-03T18:00:00Z",
+      "open": 21068.25,
+      "high": 21070.75,
+      "low": 21067.75,
+      "close": 21070.25,
+      "volume": 4284.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-03T18:15:00Z",
+      "open": 21070.25,
+      "high": 21070.75,
+      "low": 21067.5,
+      "close": 21068.0,
+      "volume": 4284.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-03T18:30:00Z",
+      "open": 21068.0,
+      "high": 21070.5,
+      "low": 21067.5,
+      "close": 21070.0,
+      "volume": 4284.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-03T18:45:00Z",
+      "open": 21070.0,
+      "high": 21072.5,
+      "low": 21069.5,
+      "close": 21072.0,
+      "volume": 6120.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-03T19:00:00Z",
+      "open": 21072.0,
+      "high": 21074.5,
+      "low": 21071.5,
+      "close": 21074.0,
+      "volume": 6120.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-03T19:15:00Z",
+      "open": 21074.0,
+      "high": 21074.5,
+      "low": 21071.25,
+      "close": 21071.75,
+      "volume": 6120.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-03T19:30:00Z",
+      "open": 21071.75,
+      "high": 21074.25,
+      "low": 21071.25,
+      "close": 21073.75,
+      "volume": 6120.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-03T19:45:00Z",
+      "open": 21073.75,
+      "high": 21076.25,
+      "low": 21073.25,
+      "close": 21075.75,
+      "volume": 6120.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-03T20:00:00Z",
+      "open": 21075.75,
+      "high": 21078.25,
+      "low": 21075.25,
+      "close": 21077.75,
+      "volume": 6120.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-03T20:15:00Z",
+      "open": 21077.75,
+      "high": 21078.25,
+      "low": 21075.0,
+      "close": 21075.5,
+      "volume": 6120.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-03T20:30:00Z",
+      "open": 21075.5,
+      "high": 21078.0,
+      "low": 21075.0,
+      "close": 21077.5,
+      "volume": 8568.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-03T20:45:00Z",
+      "open": 21077.5,
+      "high": 21080.0,
+      "low": 21077.0,
+      "close": 21079.5,
+      "volume": 8568.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-04T14:30:00Z",
+      "open": 21079.5,
+      "high": 21082.0,
+      "low": 21079.0,
+      "close": 21081.5,
+      "volume": 12936.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-04T14:45:00Z",
+      "open": 21081.5,
+      "high": 21084.0,
+      "low": 21081.0,
+      "close": 21083.5,
+      "volume": 12936.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-04T15:00:00Z",
+      "open": 21083.5,
+      "high": 21086.0,
+      "low": 21083.0,
+      "close": 21085.5,
+      "volume": 5880.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-04T15:15:00Z",
+      "open": 21085.5,
+      "high": 21086.0,
+      "low": 21082.75,
+      "close": 21083.25,
+      "volume": 5880.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-04T15:30:00Z",
+      "open": 21083.25,
+      "high": 21085.75,
+      "low": 21082.75,
+      "close": 21085.25,
+      "volume": 5880.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-04T15:45:00Z",
+      "open": 21085.25,
+      "high": 21087.75,
+      "low": 21084.75,
+      "close": 21087.25,
+      "volume": 5880.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-04T16:00:00Z",
+      "open": 21087.25,
+      "high": 21089.75,
+      "low": 21086.75,
+      "close": 21089.25,
+      "volume": 5880.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-04T16:15:00Z",
+      "open": 21089.25,
+      "high": 21089.75,
+      "low": 21086.5,
+      "close": 21087.0,
+      "volume": 5880.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-04T16:30:00Z",
+      "open": 21087.0,
+      "high": 21089.5,
+      "low": 21086.5,
+      "close": 21089.0,
+      "volume": 5880.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-04T16:45:00Z",
+      "open": 21089.0,
+      "high": 21091.5,
+      "low": 21088.5,
+      "close": 21091.0,
+      "volume": 5880.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-04T17:00:00Z",
+      "open": 21091.0,
+      "high": 21093.5,
+      "low": 21090.5,
+      "close": 21093.0,
+      "volume": 5880.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-04T17:15:00Z",
+      "open": 21093.0,
+      "high": 21093.5,
+      "low": 21090.25,
+      "close": 21090.75,
+      "volume": 4116.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-04T17:30:00Z",
+      "open": 21090.75,
+      "high": 21093.25,
+      "low": 21090.25,
+      "close": 21092.75,
+      "volume": 4116.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-04T17:45:00Z",
+      "open": 21092.75,
+      "high": 21095.25,
+      "low": 21092.25,
+      "close": 21094.75,
+      "volume": 4116.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-04T18:00:00Z",
+      "open": 21094.75,
+      "high": 21097.25,
+      "low": 21094.25,
+      "close": 21096.75,
+      "volume": 4116.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-04T18:15:00Z",
+      "open": 21096.75,
+      "high": 21097.25,
+      "low": 21094.0,
+      "close": 21094.5,
+      "volume": 4116.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-04T18:30:00Z",
+      "open": 21094.5,
+      "high": 21097.0,
+      "low": 21094.0,
+      "close": 21096.5,
+      "volume": 4116.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-04T18:45:00Z",
+      "open": 21096.5,
+      "high": 21099.0,
+      "low": 21096.0,
+      "close": 21098.5,
+      "volume": 5880.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-04T19:00:00Z",
+      "open": 21098.5,
+      "high": 21101.0,
+      "low": 21098.0,
+      "close": 21100.5,
+      "volume": 5880.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-04T19:15:00Z",
+      "open": 21100.5,
+      "high": 21101.0,
+      "low": 21097.75,
+      "close": 21098.25,
+      "volume": 5880.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-04T19:30:00Z",
+      "open": 21098.25,
+      "high": 21100.75,
+      "low": 21097.75,
+      "close": 21100.25,
+      "volume": 5880.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-04T19:45:00Z",
+      "open": 21100.25,
+      "high": 21102.75,
+      "low": 21099.75,
+      "close": 21102.25,
+      "volume": 5880.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-04T20:00:00Z",
+      "open": 21102.25,
+      "high": 21104.75,
+      "low": 21101.75,
+      "close": 21104.25,
+      "volume": 5880.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-04T20:15:00Z",
+      "open": 21104.25,
+      "high": 21104.75,
+      "low": 21101.5,
+      "close": 21102.0,
+      "volume": 5880.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-04T20:30:00Z",
+      "open": 21102.0,
+      "high": 21104.5,
+      "low": 21101.5,
+      "close": 21104.0,
+      "volume": 8232.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-04T20:45:00Z",
+      "open": 21104.0,
+      "high": 21106.5,
+      "low": 21103.5,
+      "close": 21106.0,
+      "volume": 8232.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-07T14:30:00Z",
+      "open": 21106.0,
+      "high": 21108.5,
+      "low": 21105.5,
+      "close": 21108.0,
+      "volume": 13200.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-07T14:45:00Z",
+      "open": 21108.0,
+      "high": 21110.5,
+      "low": 21107.5,
+      "close": 21110.0,
+      "volume": 13200.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-07T15:00:00Z",
+      "open": 21110.0,
+      "high": 21112.5,
+      "low": 21109.5,
+      "close": 21112.0,
+      "volume": 6000.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-07T15:15:00Z",
+      "open": 21112.0,
+      "high": 21112.5,
+      "low": 21109.25,
+      "close": 21109.75,
+      "volume": 6000.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-07T15:30:00Z",
+      "open": 21109.75,
+      "high": 21112.25,
+      "low": 21109.25,
+      "close": 21111.75,
+      "volume": 6000.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-07T15:45:00Z",
+      "open": 21111.75,
+      "high": 21114.25,
+      "low": 21111.25,
+      "close": 21113.75,
+      "volume": 6000.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-07T16:00:00Z",
+      "open": 21113.75,
+      "high": 21116.25,
+      "low": 21113.25,
+      "close": 21115.75,
+      "volume": 6000.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-07T16:15:00Z",
+      "open": 21115.75,
+      "high": 21116.25,
+      "low": 21113.0,
+      "close": 21113.5,
+      "volume": 6000.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-07T16:30:00Z",
+      "open": 21113.5,
+      "high": 21116.0,
+      "low": 21113.0,
+      "close": 21115.5,
+      "volume": 6000.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-07T16:45:00Z",
+      "open": 21115.5,
+      "high": 21118.0,
+      "low": 21115.0,
+      "close": 21117.5,
+      "volume": 6000.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-07T17:00:00Z",
+      "open": 21117.5,
+      "high": 21120.0,
+      "low": 21117.0,
+      "close": 21119.5,
+      "volume": 6000.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-07T17:15:00Z",
+      "open": 21119.5,
+      "high": 21120.0,
+      "low": 21116.75,
+      "close": 21117.25,
+      "volume": 4200.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-07T17:30:00Z",
+      "open": 21117.25,
+      "high": 21119.75,
+      "low": 21116.75,
+      "close": 21119.25,
+      "volume": 4200.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-07T17:45:00Z",
+      "open": 21119.25,
+      "high": 21121.75,
+      "low": 21118.75,
+      "close": 21121.25,
+      "volume": 4200.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-07T18:00:00Z",
+      "open": 21121.25,
+      "high": 21123.75,
+      "low": 21120.75,
+      "close": 21123.25,
+      "volume": 4200.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-07T18:15:00Z",
+      "open": 21123.25,
+      "high": 21123.75,
+      "low": 21120.5,
+      "close": 21121.0,
+      "volume": 4200.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-07T18:30:00Z",
+      "open": 21121.0,
+      "high": 21123.5,
+      "low": 21120.5,
+      "close": 21123.0,
+      "volume": 4200.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-07T18:45:00Z",
+      "open": 21123.0,
+      "high": 21125.5,
+      "low": 21122.5,
+      "close": 21125.0,
+      "volume": 6000.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-07T19:00:00Z",
+      "open": 21125.0,
+      "high": 21127.5,
+      "low": 21124.5,
+      "close": 21127.0,
+      "volume": 6000.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-07T19:15:00Z",
+      "open": 21127.0,
+      "high": 21127.5,
+      "low": 21124.25,
+      "close": 21124.75,
+      "volume": 6000.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-07T19:30:00Z",
+      "open": 21124.75,
+      "high": 21127.25,
+      "low": 21124.25,
+      "close": 21126.75,
+      "volume": 6000.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-07T19:45:00Z",
+      "open": 21126.75,
+      "high": 21129.25,
+      "low": 21126.25,
+      "close": 21128.75,
+      "volume": 6000.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-07T20:00:00Z",
+      "open": 21128.75,
+      "high": 21131.25,
+      "low": 21128.25,
+      "close": 21130.75,
+      "volume": 6000.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-07T20:15:00Z",
+      "open": 21130.75,
+      "high": 21131.25,
+      "low": 21128.0,
+      "close": 21128.5,
+      "volume": 6000.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-07T20:30:00Z",
+      "open": 21128.5,
+      "high": 21131.0,
+      "low": 21128.0,
+      "close": 21130.5,
+      "volume": 8400.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-07T20:45:00Z",
+      "open": 21130.5,
+      "high": 21133.0,
+      "low": 21130.0,
+      "close": 21132.5,
+      "volume": 8400.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-08T14:30:00Z",
+      "open": 21132.5,
+      "high": 21135.0,
+      "low": 21132.0,
+      "close": 21134.5,
+      "volume": 13464.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-08T14:45:00Z",
+      "open": 21134.5,
+      "high": 21137.0,
+      "low": 21134.0,
+      "close": 21136.5,
+      "volume": 13464.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-08T15:00:00Z",
+      "open": 21136.5,
+      "high": 21139.0,
+      "low": 21136.0,
+      "close": 21138.5,
+      "volume": 6120.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-08T15:15:00Z",
+      "open": 21138.5,
+      "high": 21139.0,
+      "low": 21135.75,
+      "close": 21136.25,
+      "volume": 6120.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-08T15:30:00Z",
+      "open": 21136.25,
+      "high": 21138.75,
+      "low": 21135.75,
+      "close": 21138.25,
+      "volume": 6120.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-08T15:45:00Z",
+      "open": 21138.25,
+      "high": 21140.75,
+      "low": 21137.75,
+      "close": 21140.25,
+      "volume": 6120.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-08T16:00:00Z",
+      "open": 21140.25,
+      "high": 21142.75,
+      "low": 21139.75,
+      "close": 21142.25,
+      "volume": 6120.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-08T16:15:00Z",
+      "open": 21142.25,
+      "high": 21142.75,
+      "low": 21139.5,
+      "close": 21140.0,
+      "volume": 6120.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-08T16:30:00Z",
+      "open": 21140.0,
+      "high": 21142.5,
+      "low": 21139.5,
+      "close": 21142.0,
+      "volume": 6120.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-08T16:45:00Z",
+      "open": 21142.0,
+      "high": 21144.5,
+      "low": 21141.5,
+      "close": 21144.0,
+      "volume": 6120.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-08T17:00:00Z",
+      "open": 21144.0,
+      "high": 21146.5,
+      "low": 21143.5,
+      "close": 21146.0,
+      "volume": 6120.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-08T17:15:00Z",
+      "open": 21146.0,
+      "high": 21146.5,
+      "low": 21143.25,
+      "close": 21143.75,
+      "volume": 4284.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-08T17:30:00Z",
+      "open": 21143.75,
+      "high": 21146.25,
+      "low": 21143.25,
+      "close": 21145.75,
+      "volume": 4284.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-08T17:45:00Z",
+      "open": 21145.75,
+      "high": 21148.25,
+      "low": 21145.25,
+      "close": 21147.75,
+      "volume": 4284.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-08T18:00:00Z",
+      "open": 21147.75,
+      "high": 21150.25,
+      "low": 21147.25,
+      "close": 21149.75,
+      "volume": 4284.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-08T18:15:00Z",
+      "open": 21149.75,
+      "high": 21150.25,
+      "low": 21147.0,
+      "close": 21147.5,
+      "volume": 4284.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-08T18:30:00Z",
+      "open": 21147.5,
+      "high": 21150.0,
+      "low": 21147.0,
+      "close": 21149.5,
+      "volume": 4284.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-08T18:45:00Z",
+      "open": 21149.5,
+      "high": 21152.0,
+      "low": 21149.0,
+      "close": 21151.5,
+      "volume": 6120.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-08T19:00:00Z",
+      "open": 21151.5,
+      "high": 21154.0,
+      "low": 21151.0,
+      "close": 21153.5,
+      "volume": 6120.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-08T19:15:00Z",
+      "open": 21153.5,
+      "high": 21154.0,
+      "low": 21150.75,
+      "close": 21151.25,
+      "volume": 6120.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-08T19:30:00Z",
+      "open": 21151.25,
+      "high": 21153.75,
+      "low": 21150.75,
+      "close": 21153.25,
+      "volume": 6120.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-08T19:45:00Z",
+      "open": 21153.25,
+      "high": 21155.75,
+      "low": 21152.75,
+      "close": 21155.25,
+      "volume": 6120.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-08T20:00:00Z",
+      "open": 21155.25,
+      "high": 21157.75,
+      "low": 21154.75,
+      "close": 21157.25,
+      "volume": 6120.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-08T20:15:00Z",
+      "open": 21157.25,
+      "high": 21157.75,
+      "low": 21154.5,
+      "close": 21155.0,
+      "volume": 6120.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-08T20:30:00Z",
+      "open": 21155.0,
+      "high": 21157.5,
+      "low": 21154.5,
+      "close": 21157.0,
+      "volume": 8568.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-08T20:45:00Z",
+      "open": 21157.0,
+      "high": 21159.5,
+      "low": 21156.5,
+      "close": 21159.0,
+      "volume": 8568.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-09T14:30:00Z",
+      "open": 21159.0,
+      "high": 21161.5,
+      "low": 21158.5,
+      "close": 21161.0,
+      "volume": 12936.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-09T14:45:00Z",
+      "open": 21161.0,
+      "high": 21163.5,
+      "low": 21160.5,
+      "close": 21163.0,
+      "volume": 12936.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-09T15:00:00Z",
+      "open": 21163.0,
+      "high": 21165.5,
+      "low": 21162.5,
+      "close": 21165.0,
+      "volume": 5880.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-09T15:15:00Z",
+      "open": 21165.0,
+      "high": 21165.5,
+      "low": 21162.25,
+      "close": 21162.75,
+      "volume": 5880.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-09T15:30:00Z",
+      "open": 21162.75,
+      "high": 21165.25,
+      "low": 21162.25,
+      "close": 21164.75,
+      "volume": 5880.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-09T15:45:00Z",
+      "open": 21164.75,
+      "high": 21167.25,
+      "low": 21164.25,
+      "close": 21166.75,
+      "volume": 5880.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-09T16:00:00Z",
+      "open": 21166.75,
+      "high": 21169.25,
+      "low": 21166.25,
+      "close": 21168.75,
+      "volume": 5880.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-09T16:15:00Z",
+      "open": 21168.75,
+      "high": 21169.25,
+      "low": 21166.0,
+      "close": 21166.5,
+      "volume": 5880.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-09T16:30:00Z",
+      "open": 21166.5,
+      "high": 21169.0,
+      "low": 21166.0,
+      "close": 21168.5,
+      "volume": 5880.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-09T16:45:00Z",
+      "open": 21168.5,
+      "high": 21171.0,
+      "low": 21168.0,
+      "close": 21170.5,
+      "volume": 5880.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-09T17:00:00Z",
+      "open": 21170.5,
+      "high": 21173.0,
+      "low": 21170.0,
+      "close": 21172.5,
+      "volume": 5880.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-09T17:15:00Z",
+      "open": 21172.5,
+      "high": 21173.0,
+      "low": 21169.75,
+      "close": 21170.25,
+      "volume": 4116.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-09T17:30:00Z",
+      "open": 21170.25,
+      "high": 21172.75,
+      "low": 21169.75,
+      "close": 21172.25,
+      "volume": 4116.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-09T17:45:00Z",
+      "open": 21172.25,
+      "high": 21174.75,
+      "low": 21171.75,
+      "close": 21174.25,
+      "volume": 4116.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-09T18:00:00Z",
+      "open": 21174.25,
+      "high": 21176.75,
+      "low": 21173.75,
+      "close": 21176.25,
+      "volume": 4116.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-09T18:15:00Z",
+      "open": 21176.25,
+      "high": 21176.75,
+      "low": 21173.5,
+      "close": 21174.0,
+      "volume": 4116.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-09T18:30:00Z",
+      "open": 21174.0,
+      "high": 21176.5,
+      "low": 21173.5,
+      "close": 21176.0,
+      "volume": 4116.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-09T18:45:00Z",
+      "open": 21176.0,
+      "high": 21178.5,
+      "low": 21175.5,
+      "close": 21178.0,
+      "volume": 5880.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-09T19:00:00Z",
+      "open": 21178.0,
+      "high": 21180.5,
+      "low": 21177.5,
+      "close": 21180.0,
+      "volume": 5880.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-09T19:15:00Z",
+      "open": 21180.0,
+      "high": 21180.5,
+      "low": 21177.25,
+      "close": 21177.75,
+      "volume": 5880.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-09T19:30:00Z",
+      "open": 21177.75,
+      "high": 21180.25,
+      "low": 21177.25,
+      "close": 21179.75,
+      "volume": 5880.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-09T19:45:00Z",
+      "open": 21179.75,
+      "high": 21182.25,
+      "low": 21179.25,
+      "close": 21181.75,
+      "volume": 5880.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-09T20:00:00Z",
+      "open": 21181.75,
+      "high": 21184.25,
+      "low": 21181.25,
+      "close": 21183.75,
+      "volume": 5880.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-09T20:15:00Z",
+      "open": 21183.75,
+      "high": 21184.25,
+      "low": 21181.0,
+      "close": 21181.5,
+      "volume": 5880.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-09T20:30:00Z",
+      "open": 21181.5,
+      "high": 21184.0,
+      "low": 21181.0,
+      "close": 21183.5,
+      "volume": 8232.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-09T20:45:00Z",
+      "open": 21183.5,
+      "high": 21186.0,
+      "low": 21183.0,
+      "close": 21185.5,
+      "volume": 8232.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-10T14:30:00Z",
+      "open": 21185.5,
+      "high": 21188.0,
+      "low": 21185.0,
+      "close": 21187.5,
+      "volume": 13200.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-10T14:45:00Z",
+      "open": 21187.5,
+      "high": 21190.0,
+      "low": 21187.0,
+      "close": 21189.5,
+      "volume": 13200.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-10T15:00:00Z",
+      "open": 21189.5,
+      "high": 21192.0,
+      "low": 21189.0,
+      "close": 21191.5,
+      "volume": 6000.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-10T15:15:00Z",
+      "open": 21191.5,
+      "high": 21192.0,
+      "low": 21188.75,
+      "close": 21189.25,
+      "volume": 6000.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-10T15:30:00Z",
+      "open": 21189.25,
+      "high": 21191.75,
+      "low": 21188.75,
+      "close": 21191.25,
+      "volume": 6000.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-10T15:45:00Z",
+      "open": 21191.25,
+      "high": 21193.75,
+      "low": 21190.75,
+      "close": 21193.25,
+      "volume": 6000.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-10T16:00:00Z",
+      "open": 21193.25,
+      "high": 21195.75,
+      "low": 21192.75,
+      "close": 21195.25,
+      "volume": 6000.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-10T16:15:00Z",
+      "open": 21195.25,
+      "high": 21195.75,
+      "low": 21192.5,
+      "close": 21193.0,
+      "volume": 6000.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-10T16:30:00Z",
+      "open": 21193.0,
+      "high": 21195.5,
+      "low": 21192.5,
+      "close": 21195.0,
+      "volume": 6000.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-10T16:45:00Z",
+      "open": 21195.0,
+      "high": 21197.5,
+      "low": 21194.5,
+      "close": 21197.0,
+      "volume": 6000.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-10T17:00:00Z",
+      "open": 21197.0,
+      "high": 21199.5,
+      "low": 21196.5,
+      "close": 21199.0,
+      "volume": 6000.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-10T17:15:00Z",
+      "open": 21199.0,
+      "high": 21199.5,
+      "low": 21196.25,
+      "close": 21196.75,
+      "volume": 4200.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-10T17:30:00Z",
+      "open": 21196.75,
+      "high": 21199.25,
+      "low": 21196.25,
+      "close": 21198.75,
+      "volume": 4200.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-10T17:45:00Z",
+      "open": 21198.75,
+      "high": 21201.25,
+      "low": 21198.25,
+      "close": 21200.75,
+      "volume": 4200.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-10T18:00:00Z",
+      "open": 21200.75,
+      "high": 21203.25,
+      "low": 21200.25,
+      "close": 21202.75,
+      "volume": 4200.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-10T18:15:00Z",
+      "open": 21202.75,
+      "high": 21203.25,
+      "low": 21200.0,
+      "close": 21200.5,
+      "volume": 4200.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-10T18:30:00Z",
+      "open": 21200.5,
+      "high": 21203.0,
+      "low": 21200.0,
+      "close": 21202.5,
+      "volume": 4200.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-10T18:45:00Z",
+      "open": 21202.5,
+      "high": 21205.0,
+      "low": 21192.25,
+      "close": 21204.5,
+      "volume": 6000.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-10T19:00:00Z",
+      "open": 21204.5,
+      "high": 21207.0,
+      "low": 21193.25,
+      "close": 21206.5,
+      "volume": 6000.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-10T19:15:00Z",
+      "open": 21206.5,
+      "high": 21209.0,
+      "low": 21194.5,
+      "close": 21208.5,
+      "volume": 6000.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-10T19:30:00Z",
+      "open": 21208.5,
+      "high": 21211.0,
+      "low": 21195.75,
+      "close": 21210.5,
+      "volume": 6000.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-10T19:45:00Z",
+      "open": 21210.5,
+      "high": 21218.0,
+      "low": 21210.0,
+      "close": 21217.5,
+      "volume": 6000.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-10T20:00:00Z",
+      "open": 21217.5,
+      "high": 21225.0,
+      "low": 21217.0,
+      "close": 21224.5,
+      "volume": 6000.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-10T20:15:00Z",
+      "open": 21224.5,
+      "high": 21232.0,
+      "low": 21224.0,
+      "close": 21231.5,
+      "volume": 6000.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-10T20:30:00Z",
+      "open": 21231.5,
+      "high": 21239.0,
+      "low": 21231.0,
+      "close": 21238.5,
+      "volume": 8400.0,
+      "complete": true,
+      "timeframe": "15m"
+    },
+    {
+      "timestamp": "2026-12-10T20:45:00Z",
+      "open": 21238.5,
+      "high": 21246.0,
+      "low": 21238.0,
+      "close": 21245.5,
+      "volume": 21000.0,
+      "complete": true,
+      "timeframe": "15m"
+    }
+  ]
+}
